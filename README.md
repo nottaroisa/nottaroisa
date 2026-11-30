@@ -25,7 +25,7 @@ Estudio 2º de DAM y me oriento al desarrollo full stack, con base en Java, MySQ
 |:--|:--|
 | `estudia` | 2º DAM en CPR Liceo La Paz (2025 – 2027) |
 | `stack` | Java, MySQL, HTML, CSS, Git |
-| `busca` | Prácticas (FCT) de backend o full stack |
+| `busca` | Prácticas de Desarrollo |
 | `idiomas` | Castellano e inglés B2 (Trinity) |
 | `web` | **[isabellanottaro.vercel.app](https://isabellanottaro.vercel.app)** |
 
